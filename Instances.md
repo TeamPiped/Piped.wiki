@@ -7,7 +7,6 @@ tokhmi.xyz | https://pipedapi.tokhmi.xyz | 🇺🇸 | Yes | ![](https://pipedapi
 moomoo.me | https://pipedapi.moomoo.me | 🇬🇧 | Yes | ![](https://pipedapi.moomoo.me/registered/badge)
 syncpundit.io | https://pipedapi.syncpundit.io | 🇺🇸, 🇬🇧 | Yes | ![](https://pipedapi.syncpundit.io/registered/badge)
 mha.fi | https://api-piped.mha.fi | 🇫🇮 | Yes | ![](https://api-piped.mha.fi/registered/badge)
-shimul.me | https://api-piped.shimul.me | 🇮🇳, 🇯🇵, 🇺🇸, 🇩🇪, 🇸🇦 | Yes | ![](https://api-piped.shimul.me/registered/badge)
 palash.dev | https://papius.palash.dev | 🇺🇸 | Yes | ![](https://papius.palash.dev/registered/badge)
 waffle.wiki | https://pipedapi.waffle.wiki | 🇷🇺 | Yes | ![](https://pipedapi.waffle.wiki/registered/badge)
 whatever.social | https://watchapi.whatever.social | 🇺🇸 | Yes | ![](https://watchapi.whatever.social/registered/badge)
