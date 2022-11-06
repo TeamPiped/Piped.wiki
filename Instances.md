@@ -2,7 +2,7 @@ Add new instances at the bottom of the page. **Improperly configured instances w
 
 Instance Name | Instance API URL | Instance Location(s) | CDN | Registered Users
 --- | --- | --- | --- | ---
-kavin.rocks (Official) | https://pipedapi.kavin.rocks | 🇺🇸, 🇮🇳, 🇳🇱, 🇨🇦, 🇬🇧 | Yes | ![](https://pipedapi.kavin.rocks/registered/badge)
+kavin.rocks (Official) | https://pipedapi.kavin.rocks | 🇺🇸, 🇮🇳, 🇳🇱, 🇨🇦, 🇬🇧, 🇫🇷 | Yes | ![](https://pipedapi.kavin.rocks/registered/badge)
 tokhmi.xyz | https://pipedapi.tokhmi.xyz | 🇺🇸 | Yes | ![](https://pipedapi.tokhmi.xyz/registered/badge)
 moomoo.me | https://pipedapi.moomoo.me | 🇬🇧 | Yes | ![](https://pipedapi.moomoo.me/registered/badge)
 syncpundit.io | https://pipedapi.syncpundit.io | 🇺🇸, 🇬🇧, 🇯🇵 | Yes | ![](https://pipedapi.syncpundit.io/registered/badge)
