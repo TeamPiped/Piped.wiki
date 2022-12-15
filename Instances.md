@@ -26,3 +26,4 @@ smnz.de | https://pipedapi.smnz.de | 🇩🇪 | No | ![](https://pipedapi.smnz.d
 adminforge.de | https://pipedapi.adminforge.de | 🇩🇪 | No | ![](https://pipedapi.adminforge.de/registered/badge)
 qdi.fi | https://pipedapi.qdi.fi | 🇺🇸 | No | ![](https://pipedapi.qdi.fi/registered/badge)
 hostux.net | https://piped-api.hostux.net | 🇫🇷, 🇱🇺 | No | ![](https://piped-api.hostux.net/registered/badge)
+vern.cc | https://pdapi.vern.cc | 🇺🇸 | No | ![](https://pdapi.vern.cc/registered/badge)
