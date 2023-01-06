@@ -11,7 +11,6 @@ whatever.social | https://watchapi.whatever.social | 🇺🇸, 🇩🇪 | Yes | 
 garudalinux.org | https://piped-api.garudalinux.org | 🇫🇮 | Yes | ![](https://piped-api.garudalinux.org/registered/badge)
 rivo.lol | https://pipedapi.rivo.lol | 🇨🇱 | Yes | ![](https://pipedapi.rivo.lol/registered/badge)
 aeong.one | https://pipedapi.aeong.one | 🇰🇷 | Yes | ![](https://pipedapi.aeong.one/registered/badge)
-daviteusz.eu | https://pipedapi.daviteusz.eu | 🇩🇪 | Yes | ![](https://pipedapi.daviteusz.eu/registered/badge)
 leptons.xyz | https://pipedapi.leptons.xyz | 🇬🇧 | Yes | ![](https://pipedapi.leptons.xyz/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
 jae.fi | https://api.yt.jae.fi | 🇫🇮 | No | ![](https://api.yt.jae.fi/registered/badge)
