@@ -12,6 +12,7 @@ garudalinux.org | https://piped-api.garudalinux.org | 🇫🇮 | Yes | ![](https
 rivo.lol | https://pipedapi.rivo.lol | 🇨🇱 | Yes | ![](https://pipedapi.rivo.lol/registered/badge)
 aeong.one | https://pipedapi.aeong.one | 🇰🇷 | Yes | ![](https://pipedapi.aeong.one/registered/badge)
 leptons.xyz | https://pipedapi.leptons.xyz | 🇬🇧 | Yes | ![](https://pipedapi.leptons.xyz/registered/badge)
+lunar.icu | https://piped-api.lunar.icu | 🇩🇪 | Yes | ![](https://piped-api.lunar.icu/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
 jae.fi | https://api.yt.jae.fi | 🇫🇮 | No | ![](https://api.yt.jae.fi/registered/badge)
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
