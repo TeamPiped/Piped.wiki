@@ -14,7 +14,7 @@ aeong.one | https://pipedapi.aeong.one | 🇰🇷 | Yes | ![](https://pipedapi.a
 leptons.xyz | https://pipedapi.leptons.xyz | 🇬🇧 | Yes | ![](https://pipedapi.leptons.xyz/registered/badge)
 lunar.icu | https://piped-api.lunar.icu | 🇩🇪 | Yes | ![](https://piped-api.lunar.icu/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
-jae.fi | https://api.yt.jae.fi | 🇫🇮 | No | ![](https://api.yt.jae.fi/registered/badge)
+777.tf | https://api.yt.777.tf | 🇫🇮 | No | ![](https://api.yt.777.tf/registered/badge)
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
 il.ax | https://pa.il.ax | 🇺🇸 | No | ![](https://pa.il.ax/registered/badge)
 privacy.com.de | https://piped-api.privacy.com.de | 🇩🇪 | No | ![](https://piped-api.privacy.com.de/registered/badge)
