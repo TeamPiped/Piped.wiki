@@ -31,5 +31,5 @@ vern.cc | https://pdapi.vern.cc | 🇺🇸 | No | ![](https://pdapi.vern.cc/regi
 chauvet.pro | https://pipedapi.chauvet.pro | 🇫🇷 | No | ![](https://pipedapi.chauvet.pro/registered/badge)
 berryez.xyz | https://pipedapi.berryez.xyz | 🇩🇪 | No | ![](https://pipedapi.berryez.xyz/registered/badge)
 projectsegfau.lt | https://api.piped.projectsegfau.lt | 🇫🇷 | No | ![](https://api.piped.projectsegfau.lt/registered/badge)
-projectsegfau.lt | https://pipedapi.in.projectsegfau.lt | 🇮🇳 | No | ![](https://pipedapi.in.projectsegfau.lt/registered/badge)
-projectsegfau.lt | https://pipedapi.us.projectsegfau.lt | 🇺🇸 | No | ![](https://pipedapi.us.projectsegfau.lt/registered/badge)
+projectsegfau.lt in | https://pipedapi.in.projectsegfau.lt | 🇮🇳 | No | ![](https://pipedapi.in.projectsegfau.lt/registered/badge)
+projectsegfau.lt us | https://pipedapi.us.projectsegfau.lt | 🇺🇸 | No | ![](https://pipedapi.us.projectsegfau.lt/registered/badge)
