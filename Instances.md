@@ -13,6 +13,7 @@ rivo.lol | https://pipedapi.rivo.lol | 🇨🇱 | Yes | ![](https://pipedapi.riv
 aeong.one | https://pipedapi.aeong.one | 🇰🇷 | Yes | ![](https://pipedapi.aeong.one/registered/badge)
 leptons.xyz | https://pipedapi.leptons.xyz | 🇦🇹 | Yes | ![](https://pipedapi.leptons.xyz/registered/badge)
 lunar.icu | https://piped-api.lunar.icu | 🇩🇪 | Yes | ![](https://piped-api.lunar.icu/registered/badge)
+pfcd.me | https://pipedapi.pfcd.me | 🇩🇪 | Yes | ![](https://pipedapi.pfcd.me/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
 777.tf | https://api.yt.777.tf | 🇫🇮 | No | ![](https://api.yt.777.tf/registered/badge)
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
