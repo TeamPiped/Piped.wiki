@@ -34,3 +34,4 @@ hostux.net | https://piped-api.hostux.net | 🇫🇷, 🇱🇺 | No | ![](https:
 vern.cc | https://pdapi.vern.cc | 🇺🇸 | No | ![](https://pdapi.vern.cc/registered/badge)
 chauvet.pro | https://pipedapi.chauvet.pro | 🇫🇷 | No | ![](https://pipedapi.chauvet.pro/registered/badge)
 berryez.xyz | https://pipedapi.berryez.xyz | 🇩🇪 | No | ![](https://pipedapi.berryez.xyz/registered/badge)
+jotoma.de | https://pipedapi.jotoma.de | 🇩🇪 | No | ![](https://pipedapi.jotoma.de/registered/badge)
