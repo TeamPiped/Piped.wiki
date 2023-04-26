@@ -14,7 +14,6 @@ aeong.one | https://pipedapi.aeong.one | 🇰🇷 | Yes | ![](https://pipedapi.a
 leptons.xyz | https://pipedapi.leptons.xyz | 🇦🇹 | Yes | ![](https://pipedapi.leptons.xyz/registered/badge)
 lunar.icu | https://piped-api.lunar.icu | 🇩🇪 | Yes | ![](https://piped-api.lunar.icu/registered/badge)
 dc09.ru | https://ytapi.dc09.ru | 🇷🇺 | Yes | ![](https://ytapi.dc09.ru/registered/badge)
-pfcd.me | https://pipedapi.pfcd.me | 🇩🇪 | Yes | ![](https://pipedapi.pfcd.me/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
 777.tf | https://api.yt.777.tf | 🇫🇮 | No | ![](https://api.yt.777.tf/registered/badge)
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
@@ -35,3 +34,4 @@ vern.cc | https://pdapi.vern.cc | 🇺🇸 | No | ![](https://pdapi.vern.cc/regi
 chauvet.pro | https://pipedapi.chauvet.pro | 🇫🇷 | No | ![](https://pipedapi.chauvet.pro/registered/badge)
 berryez.xyz | https://pipedapi.berryez.xyz | 🇩🇪 | No | ![](https://pipedapi.berryez.xyz/registered/badge)
 jotoma.de | https://pipedapi.jotoma.de | 🇩🇪 | No | ![](https://pipedapi.jotoma.de/registered/badge)
+pfcd.me | https://pipedapi.pfcd.me | 🇩🇪 | No | ![](https://pipedapi.pfcd.me/registered/badge)
