@@ -35,3 +35,4 @@ chauvet.pro | https://pipedapi.chauvet.pro | 🇫🇷 | No | ![](https://pipedap
 berryez.xyz | https://pipedapi.berryez.xyz | 🇩🇪 | No | ![](https://pipedapi.berryez.xyz/registered/badge)
 jotoma.de | https://pipedapi.jotoma.de | 🇩🇪 | No | ![](https://pipedapi.jotoma.de/registered/badge)
 pfcd.me | https://pipedapi.pfcd.me | 🇩🇪 | No | ![](https://pipedapi.pfcd.me/registered/badge)
+frontendfriendly.xyz | https://pipedapi.frontendfriendly.xyz | 🇺🇸 | No | ![](https://pipedapi.frontendfriendly.xyz/registered/badge)
