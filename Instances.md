@@ -16,7 +16,6 @@ lunar.icu | https://piped-api.lunar.icu | 🇩🇪 | Yes | ![](https://piped-api
 dc09.ru | https://ytapi.dc09.ru | 🇷🇺 | Yes | ![](https://ytapi.dc09.ru/registered/badge)
 kozmik.studio | https://pipedapi.kozmik.studio | 🇺🇸 | Yes | ![](https://pipedapi.kozmik.studio/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
-777.tf | https://api.yt.777.tf | 🇫🇮 | No | ![](https://api.yt.777.tf/registered/badge)
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
 il.ax | https://pa.il.ax | 🇺🇸 | No | ![](https://pa.il.ax/registered/badge)
 privacy.com.de | https://piped-api.privacy.com.de | 🇩🇪 | No | ![](https://piped-api.privacy.com.de/registered/badge)
