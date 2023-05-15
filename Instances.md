@@ -15,6 +15,7 @@ leptons.xyz | https://pipedapi.leptons.xyz | 🇦🇹 | Yes | ![](https://pipeda
 lunar.icu | https://piped-api.lunar.icu | 🇩🇪 | Yes | ![](https://piped-api.lunar.icu/registered/badge)
 dc09.ru | https://ytapi.dc09.ru | 🇷🇺 | Yes | ![](https://ytapi.dc09.ru/registered/badge)
 kozmik.studio | https://pipedapi.kozmik.studio | 🇺🇸 | Yes | ![](https://pipedapi.kozmik.studio/registered/badge)
+colinslegacy.com | https://pipedapi.colinslegacy.com | 🇺🇸 | Yes | ![](https://pipedapi.colinslegacy.com/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
 il.ax | https://pa.il.ax | 🇺🇸 | No | ![](https://pa.il.ax/registered/badge)
