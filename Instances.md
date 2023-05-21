@@ -21,7 +21,6 @@ kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | N
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
 il.ax | https://pa.il.ax | 🇺🇸 | No | ![](https://pa.il.ax/registered/badge)
 privacy.com.de | https://piped-api.privacy.com.de | 🇩🇪 | No | ![](https://piped-api.privacy.com.de/registered/badge)
-esmailelbob.xyz | https://pipedapi.esmailelbob.xyz | 🇨🇦 | No | ![](https://pipedapi.esmailelbob.xyz/registered/badge)
 projectsegfau.lt | https://api.piped.projectsegfau.lt | 🇫🇷 | No | ![](https://api.piped.projectsegfau.lt/registered/badge)
 projectsegfau.lt in | https://pipedapi.in.projectsegfau.lt | 🇮🇳 | No | ![](https://pipedapi.in.projectsegfau.lt/registered/badge)
 projectsegfau.lt us | https://pipedapi.us.projectsegfau.lt | 🇺🇸 | No | ![](https://pipedapi.us.projectsegfau.lt/registered/badge)
