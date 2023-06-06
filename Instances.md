@@ -37,3 +37,4 @@ jotoma.de | https://pipedapi.jotoma.de | 🇩🇪 | No | ![](https://pipedapi.jo
 pfcd.me | https://pipedapi.pfcd.me | 🇩🇪 | No | ![](https://pipedapi.pfcd.me/registered/badge)
 frontendfriendly.xyz | https://pipedapi.frontendfriendly.xyz | 🇺🇸 | No | ![](https://pipedapi.frontendfriendly.xyz/registered/badge)
 piped.yt | https://api.piped.yt | 🇩🇪 | No | ![](https://api.piped.yt/registered/badge)
+astartes.nl | https://pipedapi.astartes.nl | 🇳🇱 | No | ![](https://pipedapi.astartes.nl/registered/badge)
