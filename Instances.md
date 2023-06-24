@@ -36,3 +36,4 @@ pfcd.me | https://pipedapi.pfcd.me | 🇩🇪 | No | ![](https://pipedapi.pfcd.m
 frontendfriendly.xyz | https://pipedapi.frontendfriendly.xyz | 🇺🇸 | No | ![](https://pipedapi.frontendfriendly.xyz/registered/badge)
 piped.yt | https://api.piped.yt | 🇩🇪 | No | ![](https://api.piped.yt/registered/badge)
 astartes.nl | https://pipedapi.astartes.nl | 🇳🇱 | No | ![](https://pipedapi.astartes.nl/registered/badge)
+osphost.fi | https://pipedapi.osphost.fi | 🇫🇮 | No | ![](https://pipedapi.astartes.nl/registered/badge)
