@@ -37,3 +37,4 @@ frontendfriendly.xyz | https://pipedapi.frontendfriendly.xyz | 🇺🇸 | No | !
 piped.yt | https://api.piped.yt | 🇩🇪 | No | ![](https://api.piped.yt/registered/badge)
 astartes.nl | https://pipedapi.astartes.nl | 🇳🇱 | No | ![](https://pipedapi.astartes.nl/registered/badge)
 osphost.fi | https://pipedapi.osphost.fi | 🇫🇮 | No | ![](https://pipedapi.osphost.fi/registered/badge)
+simpleprivacy.fr | https://pipedapi.simpleprivacy.fr | 🇫🇷 | No | ![](https://pipedapi.simpleprivacy.fr/registered/badge)
