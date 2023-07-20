@@ -23,7 +23,7 @@ projectsegfau.lt | https://api.piped.projectsegfau.lt | 🇫🇷 | No | ![](http
 projectsegfau.lt in | https://pipedapi.in.projectsegfau.lt | 🇮🇳 | No | ![](https://pipedapi.in.projectsegfau.lt/registered/badge)
 projectsegfau.lt us | https://pipedapi.us.projectsegfau.lt | 🇺🇸 | No | ![](https://pipedapi.us.projectsegfau.lt/registered/badge)
 whatever.social | https://watchapi.whatever.social | 🇺🇸 | No | ![](https://watchapi.whatever.social/registered/badge)
-privacydev.net | https://api.piped.privacydev.net | 🇩🇪 | No | ![](https://api.piped.privacydev.net/registered/badge)
+privacydev.net | https://api.piped.privacydev.net | 🇫🇷 | No | ![](https://api.piped.privacydev.net/registered/badge)
 palveluntarjoaja.eu | https://pipedapi.palveluntarjoaja.eu | 🇫🇷 | No | ![](https://pipedapi.palveluntarjoaja.eu/registered/badge)
 smnz.de | https://pipedapi.smnz.de | 🇩🇪 | No | ![](https://pipedapi.smnz.de/registered/badge)
 adminforge.de | https://pipedapi.adminforge.de | 🇩🇪 | No | ![](https://pipedapi.adminforge.de/registered/badge)
