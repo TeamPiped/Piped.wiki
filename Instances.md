@@ -37,3 +37,4 @@ piped.yt | https://api.piped.yt | 🇩🇪 | No | ![](https://api.piped.yt/regis
 astartes.nl | https://pipedapi.astartes.nl | 🇳🇱 | No | ![](https://pipedapi.astartes.nl/registered/badge)
 osphost.fi | https://pipedapi.osphost.fi | 🇫🇮 | No | ![](https://pipedapi.osphost.fi/registered/badge)
 simpleprivacy.fr | https://pipedapi.simpleprivacy.fr | 🇫🇷 | No | ![](https://pipedapi.simpleprivacy.fr/registered/badge)
+drgns.space | https://pipedapi.drgns.space/ | 🇺🇸 | No | ![](https://pipedapi.drgns.space/registered/badge)
