@@ -31,7 +31,6 @@ adminforge.de | https://pipedapi.adminforge.de | 🇩🇪 | No | ![](https://pip
 qdi.fi | https://pipedapi.qdi.fi | 🇺🇸 | No | ![](https://pipedapi.qdi.fi/registered/badge)
 hostux.net | https://piped-api.hostux.net | 🇫🇷, 🇱🇺 | No | ![](https://piped-api.hostux.net/registered/badge)
 vern.cc | https://pdapi.vern.cc | 🇺🇸 | No | ![](https://pdapi.vern.cc/registered/badge)
-jotoma.de | https://pipedapi.jotoma.de | 🇩🇪 | No | ![](https://pipedapi.jotoma.de/registered/badge)
 pfcd.me | https://pipedapi.pfcd.me | 🇩🇪 | No | ![](https://pipedapi.pfcd.me/registered/badge)
 frontendfriendly.xyz | https://pipedapi.frontendfriendly.xyz | 🇺🇸 | No | ![](https://pipedapi.frontendfriendly.xyz/registered/badge)
 piped.yt | https://api.piped.yt | 🇩🇪 | No | ![](https://api.piped.yt/registered/badge)
