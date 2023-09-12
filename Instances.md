@@ -39,4 +39,4 @@ osphost.fi | https://pipedapi.osphost.fi | 🇫🇮 | No | ![](https://pipedapi.
 simpleprivacy.fr | https://pipedapi.simpleprivacy.fr | 🇫🇷 | No | ![](https://pipedapi.simpleprivacy.fr/registered/badge)
 drgns.space | https://pipedapi.drgns.space | 🇺🇸 | No | ![](https://pipedapi.drgns.space/registered/badge)
 ggtyler.dev | https://piapi.ggtyler.dev | 🇺🇸 | No | ![](https://piapi.ggtyler.dev/registered/badge)
-pluto.lat | https://watchapi.pluto.lat | 🇺🇸 | No | ![](https://watchapi.pluto.lat/registered/badge)
+pluto.lat | https://api.watch.pluto.lat | 🇫🇮 | No | ![](https://api.watch.pluto.lat/registered/badge)
