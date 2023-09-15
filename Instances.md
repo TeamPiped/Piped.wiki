@@ -40,3 +40,4 @@ simpleprivacy.fr | https://pipedapi.simpleprivacy.fr | 🇫🇷 | No | ![](https
 drgns.space | https://pipedapi.drgns.space | 🇺🇸 | No | ![](https://pipedapi.drgns.space/registered/badge)
 ggtyler.dev | https://piapi.ggtyler.dev | 🇺🇸 | No | ![](https://piapi.ggtyler.dev/registered/badge)
 pluto.lat | https://api.watch.pluto.lat | 🇫🇮 | No | ![](https://api.watch.pluto.lat/registered/badge)
+seitan-ayoub.lol | https://piped-backend.seitan-ayoub.lol | 🇩🇪 | No | ![](https://piped-backend.seitan-ayoub.lol/registered/badge)
