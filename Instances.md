@@ -15,6 +15,7 @@ dc09.ru | https://ytapi.dc09.ru | 🇷🇺 | Yes | ![](https://ytapi.dc09.ru/reg
 colinslegacy.com | https://pipedapi.colinslegacy.com | 🇺🇸 | Yes | ![](https://pipedapi.colinslegacy.com/registered/badge)
 vyper.me | https://yapi.vyper.me | 🇨🇱 | Yes | ![](https://yapi.vyper.me/registered/badge)
 looleh.xyz | https://api.looleh.xyz | 🇳🇱 | Yes | ![](https://api.looleh.xyz/registered/badge)
+cfe.re | https://piped-api.cfe.re | 🇵🇱 | Yes | ![](https://piped-api.cfe.re/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
 il.ax | https://pa.il.ax | 🇺🇸 | No | ![](https://pa.il.ax/registered/badge)
