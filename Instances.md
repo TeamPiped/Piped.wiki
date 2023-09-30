@@ -9,7 +9,6 @@ syncpundit.io | https://pipedapi.syncpundit.io | 🇺🇸, 🇮🇳, 🇬🇧, �
 mha.fi | https://api-piped.mha.fi | 🇫🇮 | Yes | ![](https://api-piped.mha.fi/registered/badge)
 garudalinux.org | https://piped-api.garudalinux.org | 🇫🇮 | Yes | ![](https://piped-api.garudalinux.org/registered/badge)
 rivo.lol | https://pipedapi.rivo.lol | 🇨🇱 | Yes | ![](https://pipedapi.rivo.lol/registered/badge)
-aeong.one | https://pipedapi.aeong.one | 🇰🇷 | Yes | ![](https://pipedapi.aeong.one/registered/badge)
 leptons.xyz | https://pipedapi.leptons.xyz | 🇦🇹 | Yes | ![](https://pipedapi.leptons.xyz/registered/badge)
 lunar.icu | https://piped-api.lunar.icu | 🇩🇪 | Yes | ![](https://piped-api.lunar.icu/registered/badge)
 dc09.ru | https://ytapi.dc09.ru | 🇷🇺 | Yes | ![](https://ytapi.dc09.ru/registered/badge)
