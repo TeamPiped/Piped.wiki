@@ -43,3 +43,4 @@ ggtyler.dev | https://piapi.ggtyler.dev | 🇺🇸 | No | ![](https://piapi.ggty
 pluto.lat | https://api.watch.pluto.lat | 🇫🇮 | No | ![](https://api.watch.pluto.lat/registered/badge)
 seitan-ayoub.lol | https://piped-backend.seitan-ayoub.lol | 🇩🇪 | No | ![](https://piped-backend.seitan-ayoub.lol/registered/badge)
 owo.si | https://pipedapi.owo.si | 🇩🇪 | No | ![](https://pipedapi.owo.si/registered/badge)
+12a.app | https://pipedapi.12a.app | 🇳🇱 | No | ![](https://pipedapi.12a.app/registered/badge)
