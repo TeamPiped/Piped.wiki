@@ -45,3 +45,4 @@ pluto.lat | https://api.watch.pluto.lat | 🇫🇮 | No | ![](https://api.watch.
 seitan-ayoub.lol | https://piped-backend.seitan-ayoub.lol | 🇩🇪 | No | ![](https://piped-backend.seitan-ayoub.lol/registered/badge)
 owo.si | https://pipedapi.owo.si | 🇩🇪 | No | ![](https://pipedapi.owo.si/registered/badge)
 12a.app | https://pipedapi.12a.app | 🇳🇱 | No | ![](https://pipedapi.12a.app/registered/badge)
+minionflo.net | https://api.piped.minionflo.net/ | 🇩🇪 | No | ![](https://api.piped.minionflo.net/registered/badge)
