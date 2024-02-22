@@ -51,3 +51,4 @@ owo.si | https://pipedapi.owo.si | 🇩🇪 | No | ![](https://pipedapi.owo.si/r
 minionflo.net | https://api.piped.minionflo.net | 🇩🇪 | No | ![](https://api.piped.minionflo.net/registered/badge)
 nezumi.party | https://pipedapi.nezumi.party | 🇮🇹 | No | ![](https://pipedapi.nezumi.party/registered/badge)
 ngn.tf | https://pipedapi.ngn.tf | 🇹🇷 | No | ![](https://pipedapi.ngn.tf/registered/badge)
+ducks.party | https://pipedapi.ducks.party | 🇳🇱 | No | ![](https://pipedapi.ducks.party/registered/badge)
