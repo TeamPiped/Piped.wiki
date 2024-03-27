@@ -54,3 +54,4 @@ nezumi.party | https://pipedapi.nezumi.party | 🇮🇹 | No | ![](https://piped
 ducks.party | https://pipedapi.ducks.party | 🇳🇱 | No | ![](https://pipedapi.ducks.party/registered/badge)
 ngn.tf | https://pipedapi.ngn.tf | 🇹🇷 | No | ![](https://pipedapi.ngn.tf/registered/badge)
 coldforge.xyz | https://pipedapi.coldforge.xyz | 🇺🇸 | No | ![](https://pipedapi.coldforge.xyz/registered/badge)
+codespace.cz | https://piped-api.codespace.cz | 🇨🇿 | No | ![](https://piped-api.codespace.cz/registered/badge)
