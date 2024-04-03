@@ -55,3 +55,4 @@ ducks.party | https://pipedapi.ducks.party | 🇳🇱 | No | ![](https://pipedap
 ngn.tf | https://pipedapi.ngn.tf | 🇹🇷 | No | ![](https://pipedapi.ngn.tf/registered/badge)
 coldforge.xyz | https://pipedapi.coldforge.xyz | 🇺🇸 | No | ![](https://pipedapi.coldforge.xyz/registered/badge)
 codespace.cz | https://piped-api.codespace.cz | 🇨🇿 | No | ![](https://piped-api.codespace.cz/registered/badge)
+reallyaweso.me | https://pipedapi.reallyaweso.me | 🇩🇪 | No | ![](https://pipedapi.reallyaweso.me/registered/badge)
