@@ -56,3 +56,4 @@ ngn.tf | https://pipedapi.ngn.tf | 🇹🇷 | No | ![](https://pipedapi.ngn.tf/r
 coldforge.xyz | https://pipedapi.coldforge.xyz | 🇺🇸 | No | ![](https://pipedapi.coldforge.xyz/registered/badge)
 codespace.cz | https://piped-api.codespace.cz | 🇨🇿 | No | ![](https://piped-api.codespace.cz/registered/badge)
 reallyaweso.me | https://pipedapi.reallyaweso.me | 🇩🇪 | No | ![](https://pipedapi.reallyaweso.me/registered/badge)
+phoenixthrush.com | https://pipedapi.phoenixthrush.com | 🇩🇪 | No | ![](https://pipedapi.phoenixthrush.com/registered/badge)
