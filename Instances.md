@@ -57,3 +57,4 @@ coldforge.xyz | https://pipedapi.coldforge.xyz | 🇺🇸 | No | ![](https://pip
 codespace.cz | https://piped-api.codespace.cz | 🇨🇿 | No | ![](https://piped-api.codespace.cz/registered/badge)
 reallyaweso.me | https://pipedapi.reallyaweso.me | 🇩🇪 | No | ![](https://pipedapi.reallyaweso.me/registered/badge)
 phoenixthrush.com | https://pipedapi.phoenixthrush.com | 🇩🇪 | No | ![](https://pipedapi.phoenixthrush.com/registered/badge)
+private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)
