@@ -57,3 +57,4 @@ codespace.cz | https://piped-api.codespace.cz | 🇨🇿 | No | ![](https://pipe
 reallyaweso.me | https://pipedapi.reallyaweso.me | 🇩🇪 | No | ![](https://pipedapi.reallyaweso.me/registered/badge)
 phoenixthrush.com | https://pipedapi.phoenixthrush.com | 🇩🇪 | No | ![](https://pipedapi.phoenixthrush.com/registered/badge)
 private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)
+ehwurscht.at | https://schaunapi.ehwurscht.at | 🇦🇹 | No | ![](https://schaunapi.ehwurscht.at/registered/badge)
