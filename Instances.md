@@ -59,3 +59,4 @@ phoenixthrush.com | https://pipedapi.phoenixthrush.com | 🇩🇪 | No | ![](htt
 private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)
 ehwurscht.at | https://schaunapi.ehwurscht.at | 🇦🇹 | No | ![](https://schaunapi.ehwurscht.at/registered/badge)
 dedyn.io | https://pipedapi.dedyn.io | 🇩🇪 | No | ![](https://pipedapi.dedyn.io/registered/badge)
+nosebs.ru | https://pipedapi.nosebs.ru | 🇷🇺 | No | ![](https://pipedapi.nosebs.ru/registered/badge)
