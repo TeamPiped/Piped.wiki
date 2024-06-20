@@ -21,7 +21,6 @@ vyper.me | https://yapi.vyper.me | 🇨🇱 | Yes | ![](https://yapi.vyper.me/re
 looleh.xyz | https://api.looleh.xyz | 🇳🇱 | Yes | ![](https://api.looleh.xyz/registered/badge)
 cfe.re | https://piped-api.cfe.re | 🇵🇱 | Yes | ![](https://piped-api.cfe.re/registered/badge)
 r4fo.com | https://pipedapi.r4fo.com | 🇩🇪 | Yes | ![](https://pipedapi.r4fo.com/registered/badge)
-darkness.services | https://pipedapi.darkness.services | 🇺🇸 | Yes | ![](https://pipedapi.darkness.services/registered/badge)
 kavin.rocks libre (Official) | https://pipedapi-libre.kavin.rocks | 🇳🇱 | No | ![](https://pipedapi-libre.kavin.rocks/registered/badge)
 mint.lgbt | https://pa.mint.lgbt | 🇨🇦 | No | ![](https://pa.mint.lgbt/registered/badge)
 il.ax | https://pa.il.ax | 🇺🇸 | No | ![](https://pa.il.ax/registered/badge)
@@ -60,3 +59,4 @@ private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://
 ehwurscht.at | https://schaunapi.ehwurscht.at | 🇦🇹 | No | ![](https://schaunapi.ehwurscht.at/registered/badge)
 dedyn.io | https://pipedapi.dedyn.io | 🇩🇪 | No | ![](https://pipedapi.dedyn.io/registered/badge)
 nosebs.ru | https://pipedapi.nosebs.ru | 🇫🇮 | No | ![](https://pipedapi.nosebs.ru/registered/badge)
+darkness.services | https://pipedapi.darkness.services | 🇺🇸 | No | ![](https://pipedapi.darkness.services/registered/badge)
