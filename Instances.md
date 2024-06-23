@@ -60,3 +60,4 @@ ehwurscht.at | https://schaunapi.ehwurscht.at | 🇦🇹 | No | ![](https://scha
 dedyn.io | https://pipedapi.dedyn.io | 🇩🇪 | No | ![](https://pipedapi.dedyn.io/registered/badge)
 nosebs.ru | https://pipedapi.nosebs.ru | 🇫🇮 | No | ![](https://pipedapi.nosebs.ru/registered/badge)
 darkness.services | https://pipedapi.darkness.services | 🇺🇸 | No | ![](https://pipedapi.darkness.services/registered/badge)
+andreafortuna.org | https://pipedapi.andreafortuna.org | 🇩🇪 | No | ![](https://pipedapi.andreafortuna.org/registered/badge)
