@@ -58,6 +58,5 @@ reallyaweso.me | https://pipedapi.reallyaweso.me | 🇩🇪 | No | ![](https://p
 phoenixthrush.com | https://pipedapi.phoenixthrush.com | 🇩🇪 | No | ![](https://pipedapi.phoenixthrush.com/registered/badge)
 private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)
 ehwurscht.at | https://schaunapi.ehwurscht.at | 🇦🇹 | No | ![](https://schaunapi.ehwurscht.at/registered/badge)
-dedyn.io | https://pipedapi.dedyn.io | 🇩🇪 | No | ![](https://pipedapi.dedyn.io/registered/badge)
 darkness.services | https://pipedapi.darkness.services | 🇺🇸 | No | ![](https://pipedapi.darkness.services/registered/badge)
 andreafortuna.org | https://pipedapi.andreafortuna.org | 🇩🇪 | No | ![](https://pipedapi.andreafortuna.org/registered/badge)
