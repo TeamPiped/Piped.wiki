@@ -1,3 +1,3 @@
 Welcome to the Piped instances list!
 
-You can find a list of public instances list [here](https://github.com/TeamPiped/Piped/wiki/Instances)
+The list of public instances moved to the documentation repository, you can find it [here](https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md).
